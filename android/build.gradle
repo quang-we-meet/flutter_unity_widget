@@ -67,8 +67,8 @@ dependencies {
     // AAR experiment: compile against prebuilt Unity classes instead of the
     // :unityLibrary source module (runtime .so/assets/classes come from the
     // app's unityLibrary.aar dependency).
-    compileOnly rootProject.files('tangram-libs/unity-module-classes.jar')
-    compileOnly rootProject.files('tangram-libs/unity-classes.jar')
+    compileOnly rootProject.files('unity-libs/unity-module-classes.jar')
+    compileOnly rootProject.files('unity-libs/unity-classes.jar')
 
     implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
     implementation "androidx.lifecycle:lifecycle-common:$lifecycle_version"
